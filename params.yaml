@@ -1,0 +1,20 @@
+broker:
+  host: localhost
+  port: 1883
+bridge:
+  ros2mqtt:
+    mqtt_topic: bridge_{robot_id}/cmd_vel
+    ros_topic: /cmd_vel
+    mqtt_topic: bridge_{robot_id}/scan
+    ros_topic: /scan
+    mqtt_topic: bridge{robot_id}/pose
+    ros_topic: /pose
+  mqtt2ros:
+    mqtt_topic: bridge_{robot_id}/cmd_vel
+    ros_topic: /cmd_vel
+    mqtt_topic: bridge_{robot_id}/scan
+    ros_topic: /scan
+    mqtt_topic: bridge{robot_id}/pose
+    ros_topic: /pose
+    
+    
